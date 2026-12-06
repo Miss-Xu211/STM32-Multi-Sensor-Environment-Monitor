@@ -1,0 +1,33 @@
+# Keil MDK build output
+Objects/
+Listings/
+DebugConfig/
+
+# Keil local debugger and window settings
+*.uvoptx
+*.uvgui.*
+*.uvguix.*
+JLinkLog.txt
+JLinkSettings.ini
+
+# Compiler and linker artifacts
+*.axf
+*.bin
+*.hex
+*.map
+*.o
+*.d
+*.crf
+*.lst
+*.dep
+*.iex
+*.scvd
+
+# Backup and temporary files
+*.bak
+*.tmp
+*~
+
+# Windows
+Thumbs.db
+Desktop.ini
